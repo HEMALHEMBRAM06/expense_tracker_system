@@ -1,0 +1,8 @@
+food,chole ,10,21/03/2025
+transport,delhi to jammu,250,23/05/2025
+food,dangri jil,500,5/5/2025
+transport,delhi - bokaro,700,9/5/2025
+other,,600,5/03/2005
+food,rice,50,4/6/2005
+food,eat,300,23/03/2025
+food,,100,5/03/2025
